@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGB to HSV Converter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>RGB to HSV Converter</h1>
+        <div class="instructions">
+            <p>
+                Enter an RGB color in any of these formats:<br>
+                <strong>Hex (with or without) #:</strong> <code>#8700FF</code> / <code>8700FF</code><br>
+                <strong>Decimal, comma-separated:</strong> <code>135,0,255</code><br>
+                <strong>Decimal, comma + space, 0-padded:</strong> <code>135, 00, 255</code><br>
+                <strong>Decimal, space-separated:</strong> <code>135 0 255</code>
+            </p>
+        </div>
+        <div class="input-row">
+            <input type="text" id="rgb-input" placeholder="#8700FF, 8700FF, 135,0,255, 135 0 255">
+            <button id="convert-btn">Convert</button>
+        </div>
+        <div class="output">
+            <div class="output-row">
+                <span class="output-label">HSV Values:</span>
+                <span class="output-value" id="hsv-output"></span>
+            </div>
+            <hr class="output-separator">
+            <div class="output-row">
+                <span class="output-label">HSV in hex:</span>
+                <span class="output-value" id="hex-output"></span>
+            </div>
+            <hr class="output-separator">
+            <div class="output-row">
+                <span class="output-label">Copy this to your keymap.c file:</span>
+                <span class="output-value" id="keymap-output"></span>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
